@@ -13,7 +13,7 @@
   "dependencies": {
     "@ckeditor/ckeditor5-inspector": "^5.0.0",
     "ckeditor5": "49.2.1",
-    "ckeditor5-paste-cleanup": "^0.2.1",
+    "ckeditor5-paste-cleanup": "^0.2.2",
     "mime": "^3.0.0"
   },
   "devDependencies": {
