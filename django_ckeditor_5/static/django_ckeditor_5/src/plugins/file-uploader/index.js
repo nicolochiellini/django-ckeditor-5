@@ -6,7 +6,7 @@
  * bundle in 0.2.19 because it no longer worked with v47. See LICENSE.md in this folder.
  */
 
-import { Plugin } from '@ckeditor/ckeditor5-core';
+import { Plugin } from 'ckeditor5';
 import FileUploadEditing from './fileuploadediting';
 import FileUploadUI from './fileuploadui';
 

@@ -4,10 +4,10 @@
  * For licensing, see LICENSE.md in this folder.
  */
 
-import { Command } from '@ckeditor/ckeditor5-core';
-import { FileRepository } from '@ckeditor/ckeditor5-upload';
-import { toArray } from '@ckeditor/ckeditor5-utils';
-import { findOptimalInsertionRange } from '@ckeditor/ckeditor5-widget';
+import { Command } from 'ckeditor5';
+import { FileRepository } from 'ckeditor5';
+import { toArray } from 'ckeditor5';
+import { findOptimalInsertionRange } from 'ckeditor5';
 
 /**
  * The upload file command, registered by FileUploadEditing as `uploadFile`.

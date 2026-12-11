@@ -1,4 +1,5 @@
 import ClassicEditor from './src/ckeditor';
+import 'ckeditor5/ckeditor5.css';
 import './src/override-django.css';
 
 window.ClassicEditor = ClassicEditor;

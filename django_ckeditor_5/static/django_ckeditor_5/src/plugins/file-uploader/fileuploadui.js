@@ -4,10 +4,10 @@
  * For licensing, see LICENSE.md in this folder.
  */
 
-import { Plugin } from '@ckeditor/ckeditor5-core';
-import { FileDialogButtonView } from '@ckeditor/ckeditor5-ui';
-import { IconFileUpload } from '@ckeditor/ckeditor5-icons';
-import { add } from '@ckeditor/ckeditor5-utils';
+import { Plugin } from 'ckeditor5';
+import { FileDialogButtonView } from 'ckeditor5';
+import { IconFileUpload } from 'ckeditor5';
+import { add } from 'ckeditor5';
 import mime from 'mime';
 import { createFileTypeRegExp } from './utils';
 

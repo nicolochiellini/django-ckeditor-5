@@ -4,10 +4,10 @@
  * For licensing, see LICENSE.md in this folder.
  */
 
-import { Plugin } from '@ckeditor/ckeditor5-core';
-import { Notification } from '@ckeditor/ckeditor5-ui';
-import { ClipboardPipeline } from '@ckeditor/ckeditor5-clipboard';
-import { FileRepository } from '@ckeditor/ckeditor5-upload';
+import { Plugin } from 'ckeditor5';
+import { Notification } from 'ckeditor5';
+import { ClipboardPipeline } from 'ckeditor5';
+import { FileRepository } from 'ckeditor5';
 
 import UploadFileCommand from './uploadfilecommand';
 import { createFileTypeRegExp } from './utils';
