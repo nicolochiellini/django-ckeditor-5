@@ -56,7 +56,7 @@ import { SelectAll } from '@ckeditor/ckeditor5-select-all';
 import { FindAndReplace } from '@ckeditor/ckeditor5-find-and-replace';
 import { Emoji } from '@ckeditor/ckeditor5-emoji';
 import FileUploader from './plugins/file-uploader';
-import { PasteCleanup } from 'ckeditor5-paste-cleanup';
+import { PasteButtons, PasteCleanup } from 'ckeditor5-paste-cleanup';
 
 export default class ClassicEditor extends ClassicEditorBase {
 }
@@ -88,6 +88,7 @@ ClassicEditor.builtinPlugins = [
     Font,
     PasteFromOffice,
     PasteCleanup,
+    PasteButtons,
     SimpleUploadAdapter,
     MediaEmbed,
     RemoveFormat,

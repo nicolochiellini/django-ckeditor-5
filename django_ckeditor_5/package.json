@@ -55,7 +55,7 @@
     "@ckeditor/ckeditor5-utils": "47.5.0",
     "@ckeditor/ckeditor5-widget": "47.5.0",
     "@ckeditor/ckeditor5-word-count": "47.5.0",
-    "ckeditor5-paste-cleanup": "^0.1.0",
+    "ckeditor5-paste-cleanup": "^0.2.0",
     "mime": "^3.0.0"
   },
   "devDependencies": {
